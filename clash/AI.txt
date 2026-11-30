@@ -1,3 +1,4 @@
+# Generated from rules/AI.txt by scripts/generate-ai.ts
 payload:
   # ========================================
   # Microsoft (Copilot, Bing)
@@ -18,7 +19,7 @@ payload:
   - DOMAIN-KEYWORD,logosear
 
   # ========================================
-  # OpenAI (ChatGPT, Sora)
+  # OpenAI (ChatGPT, Sora, Codex)
   # ========================================
   - DOMAIN,sora.com
   - DOMAIN,browser-intake-datadoghq.com
