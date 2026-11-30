@@ -51,6 +51,7 @@ When reporting an issue, include the client version, domain, rule file, matched 
 ## Maintaining rules
 
 - Published `rules/` and `clash/` paths are subscription URLs. Keep them stable.
+- Edit shared AI rules in `rules/AI.txt`, then run `node scripts/generate-ai.ts` (Node 22.18+). A `# Surge only` line applies to the single rule immediately below it. Commit the regenerated `clash/AI.txt` with the source.
 - For a coverage change, review both client formats and update the catalog in both languages. For an AI service, also check the separate `AI.txt` list.
 - Keep private subscriptions and generated profiles in `local/`.
 - For blocklist changes, document the source and reason. [Reject maintenance notes](rules.md#reject-policy-and-sources)
