@@ -47,3 +47,13 @@ DOMAIN-SUFFIX,nicept.net
 DOMAIN-SUFFIX,kamept.com
 DOMAIN-SUFFIX,fsm.name
 DOMAIN-SUFFIX,pterclub.net
+DOMAIN-SUFFIX,hdclone.top
+DOMAIN-SUFFIX,rousi.pro
+DOMAIN-SUFFIX,hhanclub.net
+DOMAIN-SUFFIX,springsunday.net
+DOMAIN-SUFFIX,zhuque.in
+DOMAIN-SUFFIX,haidan.cc
+DOMAIN-SUFFIX,xloli.cc
+DOMAIN-SUFFIX,crabpt.vip
+DOMAIN-SUFFIX,hddolby.com
+DOMAIN-SUFFIX,hdkyl.in
