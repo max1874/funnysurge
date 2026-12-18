@@ -50,6 +50,7 @@ rules:
 
 - `rules/` 和 `clash/` 下已发布的路径是订阅地址，应保持稳定。
 - AI 合集统一维护在 `rules/AI.txt`。编辑后用 Node 22.18+ 运行 `node scripts/generate-ai.ts`，将生成的 `clash/AI.txt` 一起提交。`# Surge only` 只对紧随其后的一条规则生效。
+- Telegram 只需编辑 `rules/telegram.txt`。域名参考 [Telegram 链接文档](https://core.telegram.org/api/links)和 [v2fly](https://github.com/v2fly/domain-list-community/blob/master/data/telegram)，网段以 [Telegram 官方列表](https://core.telegram.org/resources/cidr.txt)为准。运行 `node scripts/generate-telegram.ts`，将生成的 `clash/telegram.txt` 一起提交。
 - 调整覆盖范围时，对照两种客户端的规则，并同步更新中英文索引。修改 AI 服务时，也检查独立维护的 `AI.txt`。
 - 私有订阅和生成的配置放在 `local/`。
 - 修改屏蔽名单时记录来源和理由。[Reject 维护说明](rules.zh-Hans.md#reject-策略与来源)
