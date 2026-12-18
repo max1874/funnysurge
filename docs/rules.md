@@ -28,6 +28,7 @@ Copy the link for your client from the last column. Use an existing policy group
 | Docker | Docker Hub and GitHub Container Registry | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Docker.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Docker.txt) |
 | Google Fonts | `fonts.gstatic.com` | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Common.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Common.txt) |
 | Spotify | Spotify | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Music.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Music.txt) |
+| Telegram | Apps, web, short links, media, and official IPv4 and IPv6 ranges | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/telegram.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/telegram.txt) |
 | TikTok | TikTok, CapCut, and ByteDance overseas services | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/TikTok.txt) |
 | Private trackers | Private tracker sites | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/PT.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/PT.txt) |
 

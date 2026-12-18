@@ -28,6 +28,7 @@
 | Docker | Docker Hub 和 GitHub 容器镜像仓库 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Docker.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Docker.txt) |
 | Google Fonts | 由 `fonts.gstatic.com` 提供的字体 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Common.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Common.txt) |
 | Spotify | Spotify | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Music.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Music.txt) |
+| Telegram | 客户端、网页版、短链接、媒体和官方 IPv4 / IPv6 网段 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/telegram.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/telegram.txt) |
 | TikTok | TikTok、CapCut 和字节海外服务 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/TikTok.txt) |
 | PT 站点 | 私有 Tracker 站点 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/PT.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/PT.txt) |
 
