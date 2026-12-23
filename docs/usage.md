@@ -53,6 +53,7 @@ When reporting an issue, include the client version, domain, rule file, matched 
 - Published `rules/` and `clash/` paths are subscription URLs. Keep them stable.
 - Edit shared AI rules in `rules/AI.txt`, then run `node scripts/generate-ai.ts` (Node 22.18+). A `# Surge only` line applies to the single rule immediately below it. Commit the regenerated `clash/AI.txt` with the source.
 - Edit Telegram rules in `rules/telegram.txt`. Review domains against [Telegram deep links](https://core.telegram.org/api/links) and [v2fly](https://github.com/v2fly/domain-list-community/blob/master/data/telegram). Use [Telegram’s published IP ranges](https://core.telegram.org/resources/cidr.txt) for CIDRs. Run `node scripts/generate-telegram.ts` and commit the regenerated `clash/telegram.txt` with the source.
+- Edit `rules/WhatsApp.txt`, run `node scripts/generate-whatsapp.ts`, and commit both lists. Compare [v2fly](https://github.com/v2fly/domain-list-community/blob/master/data/whatsapp), [WhatsApp domains](https://github.com/amartinawi/whatsapp-domains/blob/main/whatsapp-domains.txt), and [Block List Project](https://github.com/blocklistproject/Lists/blob/master/whatsapp.txt). On shared domains, match only hosts specific to WhatsApp.
 - For a coverage change, review both client formats and update the catalog in both languages. For an AI service, also check the separate `AI.txt` list.
 - Keep private subscriptions and generated profiles in `local/`.
 - For blocklist changes, document the source and reason. [Reject maintenance notes](rules.md#reject-policy-and-sources)
