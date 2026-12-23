@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
-export function generateClash(name: 'AI' | 'telegram') {
+export function generateClash(name: 'AI' | 'telegram' | 'WhatsApp') {
   const source = new URL(`../rules/${name}.txt`, import.meta.url);
   const output = new URL(`../clash/${name}.txt`, import.meta.url);
   const lines = readFileSync(source, 'utf8').trimEnd().split(/\r?\n/);

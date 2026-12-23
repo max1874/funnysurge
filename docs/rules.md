@@ -29,6 +29,7 @@ Copy the link for your client from the last column. Use an existing policy group
 | Google Fonts | `fonts.gstatic.com` | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Common.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Common.txt) |
 | Spotify | Spotify | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Music.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Music.txt) |
 | Telegram | Apps, web, short links, media, and official IPv4 and IPv6 ranges | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/telegram.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/telegram.txt) |
+| WhatsApp | Chat, web, media, Business, and short links | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/WhatsApp.txt) · [Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/WhatsApp.txt) |
 | TikTok | TikTok, CapCut, and ByteDance overseas services | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/TikTok.txt) |
 | Private trackers | Private tracker sites | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/PT.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/PT.txt) |
 
@@ -49,6 +50,7 @@ Copy the link for your client from the last column. Use an existing policy group
 - **OpenAI:** The Surge versions of `OpenAI.txt` and `AI.txt` also match `chat.com`, `crixet.com`, `oaistatsig.com`, and the keyword `chatgpt-async-webps`.
 - **PT:** Surge includes `qingwapt.com` and matches the `pterclub.net` suffix. Clash uses the broader `pterclub` keyword and omits `qingwapt.com`.
 - **TikTok:** Available for Surge only.
+- **WhatsApp** uses [DOMAIN-WILDCARD](https://wiki.metacubex.one/en/config/rules/#domain-wildcard) for regional chat and media hosts. Use a client that supports it. The list excludes shared Meta domains such as `graph.facebook.com` and shared IP ranges. [Peer-to-peer calls](https://engineering.fb.com/2023/11/08/security/whatsapp-calls-enhancing-security/) may connect directly to an IP address and miss these domain rules.
 
 <a name="ibkr-coverage-and-sources--ibkr-覆盖与来源"></a>
 <a name="ibkr-覆盖与来源"></a>

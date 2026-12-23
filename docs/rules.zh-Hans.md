@@ -29,6 +29,7 @@
 | Google Fonts | 由 `fonts.gstatic.com` 提供的字体 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Common.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Common.txt) |
 | Spotify | Spotify | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/Music.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/Music.txt) |
 | Telegram | 客户端、网页版、短链接、媒体和官方 IPv4 / IPv6 网段 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/telegram.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/telegram.txt) |
+| WhatsApp | 聊天、网页版、媒体、商业服务和短链接 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/WhatsApp.txt) · [Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/WhatsApp.txt) |
 | TikTok | TikTok、CapCut 和字节海外服务 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/TikTok.txt) |
 | PT 站点 | 私有 Tracker 站点 | [Surge](https://raw.githubusercontent.com/max1874/funnysurge/main/rules/PT.txt) · [Clash / Mihomo](https://raw.githubusercontent.com/max1874/funnysurge/main/clash/PT.txt) |
 
@@ -47,6 +48,7 @@
 - **OpenAI：** Surge 版的 `OpenAI.txt` 和 `AI.txt` 还匹配 `chat.com`、`crixet.com`、`oaistatsig.com` 和关键词 `chatgpt-async-webps`。
 - **PT：** Surge 包含 `qingwapt.com`，并按后缀匹配 `pterclub.net`。Clash 使用范围更广的关键词 `pterclub`，省略了 `qingwapt.com`。
 - **TikTok：** 仅提供 Surge 版。
+- **WhatsApp** 用 [DOMAIN-WILDCARD](https://wiki.metacubex.one/config/rules/#domain-wildcard) 匹配各地区的聊天和媒体节点，需使用支持该规则的客户端。名单排除了 `graph.facebook.com` 等 Meta 共享域名和共享 IP 段。[点对点通话](https://engineering.fb.com/2023/11/08/security/whatsapp-calls-enhancing-security/)可能直接连接 IP，无法靠域名规则覆盖。
 
 ### IBKR 覆盖与来源
 

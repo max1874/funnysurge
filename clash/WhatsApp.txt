@@ -1,0 +1,26 @@
+# Generated from rules/WhatsApp.txt by scripts/generate-whatsapp.ts
+payload:
+  # WhatsApp chat, web, media and links
+  - DOMAIN-SUFFIX,wa.me
+  - DOMAIN-SUFFIX,whatsapp.com
+  - DOMAIN-SUFFIX,whatsapp.net
+  - DOMAIN-SUFFIX,wl.co
+
+  # Business, brand and alternate domains
+  - DOMAIN-SUFFIX,whatsapp.biz
+  - DOMAIN-SUFFIX,whatsapp.cc
+  - DOMAIN-SUFFIX,whatsapp.info
+  - DOMAIN-SUFFIX,whatsapp.org
+  - DOMAIN-SUFFIX,whatsapp.tv
+  - DOMAIN-SUFFIX,whatsappbrand.com
+  - DOMAIN-SUFFIX,whatsappbusiness.com
+  - DOMAIN-SUFFIX,whatsapp-plus.info
+  - DOMAIN-SUFFIX,whatsapp-plus.me
+  - DOMAIN-SUFFIX,whatsapp-plus.net
+
+  # WhatsApp-specific hosts on shared infrastructure
+  - DOMAIN,whatsapp-api.arkoselabs.com
+  - DOMAIN,whatsapp.fbsbx.com
+  - DOMAIN-WILDCARD,fna-whatsapp-shv-*.fbcdn.net
+  - DOMAIN-WILDCARD,whatsapp-cdn-shv-*.fbcdn.net
+  - DOMAIN-WILDCARD,whatsapp-chatd-edge-shv-*.facebook.com
